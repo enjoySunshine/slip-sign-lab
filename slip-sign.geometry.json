@@ -1,0 +1,659 @@
+{
+  "generatedAt": "2026-12-02T16:19:38.578Z",
+  "task": "slip-sign-lab",
+  "spec": {
+    "task": "slip-sign-lab",
+    "title": "登记条与牌子板布局图",
+    "unitWidth": "8.0000",
+    "unit": "权重 1 画成宽 8.0000",
+    "totalWeight": 20,
+    "totalWidth": "160.0000",
+    "slips": [
+      {
+        "no": 1,
+        "raw": "东区/甲\\/乙",
+        "path": [
+          "东区",
+          "甲/乙"
+        ],
+        "name": "甲/乙",
+        "weight": 5,
+        "width": "40.0000"
+      },
+      {
+        "no": 2,
+        "raw": "东区/丙",
+        "path": [
+          "东区",
+          "丙"
+        ],
+        "name": "丙",
+        "weight": 3,
+        "width": "24.0000"
+      },
+      {
+        "no": 3,
+        "raw": "东区/丁/一",
+        "path": [
+          "东区",
+          "丁",
+          "一"
+        ],
+        "name": "一",
+        "weight": 4,
+        "width": "32.0000"
+      },
+      {
+        "no": 4,
+        "raw": "东区/丁/二",
+        "path": [
+          "东区",
+          "丁",
+          "二"
+        ],
+        "name": "二",
+        "weight": 2,
+        "width": "16.0000"
+      },
+      {
+        "no": 5,
+        "raw": "西区/戊",
+        "path": [
+          "西区",
+          "戊"
+        ],
+        "name": "戊",
+        "weight": 6,
+        "width": "48.0000"
+      }
+    ],
+    "plates": [
+      {
+        "id": "all",
+        "name": "全场",
+        "role": "board",
+        "depth": 0,
+        "weight": 20,
+        "parent": null,
+        "x": "0.0000",
+        "y": "0.0000",
+        "width": "160.0000",
+        "height": "36.0000",
+        "fill": "#f8fafc",
+        "stroke": "#0f172a",
+        "sw": 0.34,
+        "text": "#0f172a"
+      },
+      {
+        "id": "east",
+        "name": "东区",
+        "role": "zone",
+        "depth": 1,
+        "weight": 14,
+        "parent": "全场",
+        "x": "0.0000",
+        "y": "2.4000",
+        "width": "112.0000",
+        "height": "31.2000",
+        "fill": [
+          "#dbeafe",
+          "#93c5fd"
+        ],
+        "stroke": "#1d4ed8",
+        "sw": 0.22,
+        "text": "#1e3a8a"
+      },
+      {
+        "id": "west",
+        "name": "西区",
+        "role": "zone",
+        "depth": 1,
+        "weight": 6,
+        "parent": "全场",
+        "x": "112.0000",
+        "y": "2.4000",
+        "width": "48.0000",
+        "height": "31.2000",
+        "fill": [
+          "#ccfbf1",
+          "#5eead4"
+        ],
+        "stroke": "#0f766e",
+        "sw": 0.22,
+        "text": "#134e4a"
+      },
+      {
+        "id": "ab",
+        "name": "甲/乙",
+        "role": "stall",
+        "depth": 2,
+        "weight": 5,
+        "slipNo": 1,
+        "parent": "东区",
+        "x": "0.0000",
+        "y": "6.8000",
+        "width": "40.0000",
+        "height": "22.4000",
+        "fill": [
+          "#60a5fa",
+          "#1d4ed8"
+        ],
+        "stroke": "#1e40af",
+        "sw": 0.18,
+        "text": "#ffffff",
+        "sub": "#dbeafe"
+      },
+      {
+        "id": "c",
+        "name": "丙",
+        "role": "stall",
+        "depth": 2,
+        "weight": 3,
+        "slipNo": 2,
+        "parent": "东区",
+        "x": "40.0000",
+        "y": "6.8000",
+        "width": "24.0000",
+        "height": "22.4000",
+        "fill": [
+          "#fbbf24",
+          "#d97706"
+        ],
+        "stroke": "#92400e",
+        "sw": 0.18,
+        "text": "#ffffff",
+        "sub": "#fef3c7"
+      },
+      {
+        "id": "d",
+        "name": "丁",
+        "role": "group",
+        "depth": 2,
+        "weight": 6,
+        "parent": "东区",
+        "x": "64.0000",
+        "y": "6.8000",
+        "width": "48.0000",
+        "height": "22.4000",
+        "fill": [
+          "#8b5cf6",
+          "#6d28d9"
+        ],
+        "stroke": "#5b21b6",
+        "sw": 0.18,
+        "text": "#ffffff",
+        "sub": "#ede9fe"
+      },
+      {
+        "id": "one",
+        "name": "一",
+        "role": "stall",
+        "depth": 3,
+        "weight": 4,
+        "slipNo": 3,
+        "parent": "丁",
+        "x": "64.0000",
+        "y": "12.6000",
+        "width": "32.0000",
+        "height": "13.6000",
+        "fill": "#ede9fe",
+        "stroke": "#7c3aed",
+        "sw": 0.16,
+        "text": "#4c1d95",
+        "sub": "#6d28d9"
+      },
+      {
+        "id": "two",
+        "name": "二",
+        "role": "stall",
+        "depth": 3,
+        "weight": 2,
+        "slipNo": 4,
+        "parent": "丁",
+        "x": "96.0000",
+        "y": "12.6000",
+        "width": "16.0000",
+        "height": "13.6000",
+        "fill": "#ddd6fe",
+        "stroke": "#6d28d9",
+        "sw": 0.16,
+        "text": "#4c1d95",
+        "sub": "#5b21b6"
+      },
+      {
+        "id": "e",
+        "name": "戊",
+        "role": "stall",
+        "depth": 2,
+        "weight": 6,
+        "slipNo": 5,
+        "parent": "西区",
+        "x": "112.0000",
+        "y": "6.8000",
+        "width": "48.0000",
+        "height": "22.4000",
+        "fill": [
+          "#2dd4bf",
+          "#0d9488"
+        ],
+        "stroke": "#115e59",
+        "sw": 0.18,
+        "text": "#ffffff",
+        "sub": "#ccfbf1"
+      }
+    ],
+    "chains": {
+      "slips": [
+        {
+          "x0": 0,
+          "x1": 40,
+          "label": "甲/乙 40.0000",
+          "color": "#1d4ed8",
+          "size": 1.55
+        },
+        {
+          "x0": 40,
+          "x1": 64,
+          "label": "丙 24.0000",
+          "color": "#b45309",
+          "size": 1.55
+        },
+        {
+          "x0": 64,
+          "x1": 96,
+          "label": "一 32.0000",
+          "color": "#6d28d9",
+          "size": 1.55
+        },
+        {
+          "x0": 96,
+          "x1": 112,
+          "label": "二 16.0000",
+          "color": "#6d28d9",
+          "size": 1.5
+        },
+        {
+          "x0": 112,
+          "x1": 160,
+          "label": "戊 48.0000",
+          "color": "#0f766e",
+          "size": 1.55
+        }
+      ],
+      "ding": [
+        {
+          "x0": 64,
+          "x1": 112,
+          "label": "丁 48.0000 ＝ 32.0000 ＋ 16.0000（权重 6）",
+          "color": "#6d28d9",
+          "size": 1.5
+        }
+      ],
+      "zones": [
+        {
+          "x0": 0,
+          "x1": 112,
+          "label": "东区 112.0000（权重 14）＝ 40.0000 ＋ 24.0000 ＋ 48.0000",
+          "color": "#1d4ed8",
+          "size": 1.45
+        },
+        {
+          "x0": 112,
+          "x1": 160,
+          "label": "西区 48.0000（权重 6）＝ 戊",
+          "color": "#0f766e",
+          "size": 1.45
+        }
+      ],
+      "total": [
+        {
+          "x0": 0,
+          "x1": 160,
+          "label": "全场 160.0000（权重 20 ＝ 5 ＋ 3 ＋ 4 ＋ 2 ＋ 6；20 × 8.0000）",
+          "color": "#0f172a",
+          "size": 1.5
+        }
+      ]
+    },
+    "boundaryTicks": [
+      0,
+      40,
+      64,
+      96,
+      112,
+      160
+    ]
+  },
+  "board": {
+    "unitWidth": 8,
+    "totalWidth": 160,
+    "plates": [
+      {
+        "id": "all",
+        "name": "全场",
+        "role": "board",
+        "depth": 0,
+        "parent": null,
+        "slipNo": null,
+        "ownWeight": null,
+        "totalWeight": 20,
+        "x": 0,
+        "width": 160,
+        "right": 160,
+        "x4": "0.0000",
+        "width4": "160.0000",
+        "right4": "160.0000"
+      },
+      {
+        "id": "east",
+        "name": "东区",
+        "role": "zone",
+        "depth": 1,
+        "parent": "全场",
+        "slipNo": null,
+        "ownWeight": null,
+        "totalWeight": 14,
+        "x": 0,
+        "width": 112,
+        "right": 112,
+        "x4": "0.0000",
+        "width4": "112.0000",
+        "right4": "112.0000"
+      },
+      {
+        "id": "west",
+        "name": "西区",
+        "role": "zone",
+        "depth": 1,
+        "parent": "全场",
+        "slipNo": null,
+        "ownWeight": null,
+        "totalWeight": 6,
+        "x": 112,
+        "width": 48,
+        "right": 160,
+        "x4": "112.0000",
+        "width4": "48.0000",
+        "right4": "160.0000"
+      },
+      {
+        "id": "ab",
+        "name": "甲/乙",
+        "role": "stall",
+        "depth": 2,
+        "parent": "东区",
+        "slipNo": 1,
+        "ownWeight": 5,
+        "totalWeight": 5,
+        "x": 0,
+        "width": 40,
+        "right": 40,
+        "x4": "0.0000",
+        "width4": "40.0000",
+        "right4": "40.0000"
+      },
+      {
+        "id": "c",
+        "name": "丙",
+        "role": "stall",
+        "depth": 2,
+        "parent": "东区",
+        "slipNo": 2,
+        "ownWeight": 3,
+        "totalWeight": 3,
+        "x": 40,
+        "width": 24,
+        "right": 64,
+        "x4": "40.0000",
+        "width4": "24.0000",
+        "right4": "64.0000"
+      },
+      {
+        "id": "d",
+        "name": "丁",
+        "role": "group",
+        "depth": 2,
+        "parent": "东区",
+        "slipNo": null,
+        "ownWeight": null,
+        "totalWeight": 6,
+        "x": 64,
+        "width": 48,
+        "right": 112,
+        "x4": "64.0000",
+        "width4": "48.0000",
+        "right4": "112.0000"
+      },
+      {
+        "id": "one",
+        "name": "一",
+        "role": "stall",
+        "depth": 3,
+        "parent": "丁",
+        "slipNo": 3,
+        "ownWeight": 4,
+        "totalWeight": 4,
+        "x": 64,
+        "width": 32,
+        "right": 96,
+        "x4": "64.0000",
+        "width4": "32.0000",
+        "right4": "96.0000"
+      },
+      {
+        "id": "two",
+        "name": "二",
+        "role": "stall",
+        "depth": 3,
+        "parent": "丁",
+        "slipNo": 4,
+        "ownWeight": 2,
+        "totalWeight": 2,
+        "x": 96,
+        "width": 16,
+        "right": 112,
+        "x4": "96.0000",
+        "width4": "16.0000",
+        "right4": "112.0000"
+      },
+      {
+        "id": "e",
+        "name": "戊",
+        "role": "stall",
+        "depth": 2,
+        "parent": "西区",
+        "slipNo": 5,
+        "ownWeight": 6,
+        "totalWeight": 6,
+        "x": 112,
+        "width": 48,
+        "right": 160,
+        "x4": "112.0000",
+        "width4": "48.0000",
+        "right4": "160.0000"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "第一张登记条原文为 东区/甲\\/乙（含反斜杠转义）",
+      "actual": "东区/甲\\/乙",
+      "expected": "东区/甲\\/乙",
+      "pass": true
+    },
+    {
+      "name": "转义解析后第一条路径是两段 [东区, 甲/乙]，不是三层",
+      "actual": "[\"东区\",\"甲/乙\"]",
+      "expected": "[\"东区\",\"甲/乙\"]",
+      "pass": true
+    },
+    {
+      "name": "摊名「甲/乙」内部确实夹着一条斜线",
+      "actual": "甲/乙",
+      "expected": "甲/乙",
+      "pass": true
+    },
+    {
+      "name": "错误硬切对照：去掉转义再按每条斜线切会得到 东区/甲/乙 三层（牌子上无此层）",
+      "actual": "[\"东区\",\"甲\",\"乙\"]",
+      "expected": "[\"东区\",\"甲\",\"乙\"]",
+      "pass": true
+    },
+    {
+      "name": "parseSlipPath → formatSlipPath 对五张条全部可逆",
+      "actual": "5/5 可逆",
+      "expected": "5/5 可逆",
+      "pass": true
+    },
+    {
+      "name": "五张登记条的摊名依次为 甲/乙、丙、一、二、戊",
+      "actual": "甲/乙、丙、一、二、戊",
+      "expected": "甲/乙、丙、一、二、戊",
+      "pass": true
+    },
+    {
+      "name": "比例尺 UNIT_WIDTH = 8（写作 8.0000）",
+      "actual": "8.0000",
+      "expected": "8.0000",
+      "pass": true
+    },
+    {
+      "name": "登记摊「甲/乙」：权重 5 × 8.0000 = 40.0000",
+      "actual": "40",
+      "expected": "40.0000",
+      "pass": true
+    },
+    {
+      "name": "登记摊「丙」：权重 3 × 8.0000 = 24.0000",
+      "actual": "24",
+      "expected": "24.0000",
+      "pass": true
+    },
+    {
+      "name": "登记摊「一」：权重 4 × 8.0000 = 32.0000",
+      "actual": "32",
+      "expected": "32.0000",
+      "pass": true
+    },
+    {
+      "name": "登记摊「二」：权重 2 × 8.0000 = 16.0000",
+      "actual": "16",
+      "expected": "16.0000",
+      "pass": true
+    },
+    {
+      "name": "登记摊「戊」：权重 6 × 8.0000 = 48.0000",
+      "actual": "48",
+      "expected": "48.0000",
+      "pass": true
+    },
+    {
+      "name": "五张登记条权重合计 5 + 3 + 4 + 2 + 6 = 20",
+      "actual": "20",
+      "expected": "20",
+      "pass": true
+    },
+    {
+      "name": "全场宽度 = 权重合计 20 × 8.0000 = 160.0000",
+      "actual": "160.0000",
+      "expected": "160.0000",
+      "pass": true
+    },
+    {
+      "name": "丁没有登记条：丁权重 = 一 4 + 二 2 = 6",
+      "actual": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "name": "丁牌子宽 = 一 32.0000 + 二 16.0000 = 48.0000",
+      "actual": "48.0000",
+      "expected": "48.0000",
+      "pass": true
+    },
+    {
+      "name": "东区权重 = 甲/乙 5 + 丙 3 + 丁 6 = 14",
+      "actual": "14",
+      "expected": "14",
+      "pass": true
+    },
+    {
+      "name": "东区宽度闭合：40.0000 + 24.0000 + 48.0000 = 112.0000",
+      "actual": "112.0000",
+      "expected": "112.0000",
+      "pass": true
+    },
+    {
+      "name": "西区没有登记条：西区权重 = 戊权重 = 6",
+      "actual": "6/6",
+      "expected": "6/6",
+      "pass": true
+    },
+    {
+      "name": "西区与戊两块牌子同宽且左右对齐：均为 [112.0000, 160.0000]",
+      "actual": "112.0000..160.0000 / 112.0000..160.0000",
+      "expected": "112.0000..160.0000 / 112.0000..160.0000",
+      "pass": true
+    },
+    {
+      "name": "全场宽度闭合：东区 112.0000 + 西区 48.0000 = 160.0000",
+      "actual": "160.0000",
+      "expected": "160.0000",
+      "pass": true
+    },
+    {
+      "name": "甲/乙左缘与东区、全场左缘对齐：x = 0.0000",
+      "actual": "0.0000/0.0000/0.0000",
+      "expected": "0.0000/0.0000/0.0000",
+      "pass": true
+    },
+    {
+      "name": "丙紧挨甲/乙右侧：丙 x = 40.0000，左缘接甲/乙右缘 40.0000",
+      "actual": "40.0000（甲/乙右缘 40.0000）",
+      "expected": "40.0000（甲/乙右缘 40.0000）",
+      "pass": true
+    },
+    {
+      "name": "丁在丙右侧：丁 x = 64.0000，丁右缘 112.0000 与东区右缘对齐",
+      "actual": "64.0000..112.0000（东区右缘 112.0000）",
+      "expected": "64.0000..112.0000（东区右缘 112.0000）",
+      "pass": true
+    },
+    {
+      "name": "一在丁内左侧 [64.0000,96.0000]，二在右侧 [96.0000,112.0000]，首尾相接",
+      "actual": "64.0000..96.0000 / 96.0000..112.0000",
+      "expected": "64.0000..96.0000 / 96.0000..112.0000",
+      "pass": true
+    },
+    {
+      "name": "西区在东区右边：东区右缘 112.0000 ＝ 西区左缘 112.0000；西区右缘＝全场右缘 160.0000",
+      "actual": "112.0000 = 112.0000；160.0000 = 160.0000",
+      "expected": "112.0000 = 112.0000；160.0000 = 160.0000",
+      "pass": true
+    },
+    {
+      "name": "丁牌宽 48.0000 与西区牌宽 48.0000 相等（一个在东区里面，一个在东区旁边）",
+      "actual": "48.0000 / 48.0000",
+      "expected": "48.0000 / 48.0000",
+      "pass": true
+    },
+    {
+      "name": "SPEC 九块牌子的 x/width/right 与解析布局逐字一致",
+      "actual": "9/9 一致",
+      "expected": "9/9 一致",
+      "pass": true
+    },
+    {
+      "name": "d3-hierarchy hierarchy.sum + partition(size=[160,40]) 复算九块牌子坐标全部相同",
+      "actual": "9/9 一致",
+      "expected": "9/9 一致",
+      "pass": true
+    }
+  ],
+  "artifacts": [
+    "slip-sign.svg",
+    "slip-sign.html",
+    "index.html",
+    "slip-sign.geometry.json"
+  ]
+}

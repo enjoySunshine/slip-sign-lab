@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>登记条与牌子板布局 · 宽 160.0000 · 权重合计 20</title>
+<style>
+  :root { --ink:#111827; --muted:#5b6472; --line:#e5e7eb; --bg:#f3f4f6; --card:#ffffff; --accent:#1d4ed8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei","PingFang SC","WenQuanYi Zen Hei",system-ui,sans-serif;
+    line-height:1.65; }
+  main { max-width:1240px; margin:0 auto; padding:32px 24px 56px; }
+  header h1 { font-size:28px; margin:0 0 8px; letter-spacing:.5px; }
+  header p { margin:0 0 20px; color:var(--muted); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px;
+    box-shadow:0 10px 30px rgba(17,24,39,.08); padding:18px; margin-bottom:24px; }
+  .figure { overflow-x:auto; }
+  .figure svg { width:100%; min-width:900px; height:auto; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:start; }
+  @media (max-width:1100px){ .grid { grid-template-columns:1fr; } }
+  h2 { font-size:19px; margin:4px 0 12px; }
+  .table-wrap { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th,td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:middle; }
+  th { font-size:13px; color:var(--muted); font-weight:600; white-space:nowrap; }
+  td.num, th.num { font-family:"DejaVu Sans Mono",Consolas,monospace; font-size:13px; white-space:nowrap; }
+  td.mono { font-family:"DejaVu Sans Mono",Consolas,monospace; font-size:12.5px; }
+  .dot { display:inline-block; width:14px; height:14px; border-radius:4px; margin-right:8px; vertical-align:-2px; }
+  ul.checks { list-style:none; margin:0; padding:0; font-size:13.5px; }
+  ul.checks li { display:flex; gap:9px; padding:7px 0; border-bottom:1px dashed var(--line); }
+  ul.checks li:last-child { border-bottom:none; }
+  .mark { flex:none; width:20px; height:20px; border-radius:50%; color:#fff; font-size:12px;
+    display:inline-flex; align-items:center; justify-content:center; margin-top:3px; }
+  .ok .mark { background:#15803d; }
+  .bad .mark { background:#b91c1c; }
+  code { font-family:"DejaVu Sans Mono",Consolas,monospace; background:#f1f5f9; padding:1px 6px; border-radius:5px; font-size:12.5px; }
+  .note { font-size:13px; color:var(--muted); margin-top:12px; }
+  footer { color:var(--muted); font-size:13px; text-align:center; margin-top:8px; }
+  .tag { display:inline-block; background:#eef2ff; color:#3730a3; border-radius:999px; padding:2px 12px; font-size:12.5px; margin:0 6px 6px 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>登记条与牌子板布局 · 五张登记条 → 九块牌子</h1>
+    <p>
+      <span class="tag">全场宽 160.0000 ＝ 权重 20 × 8.0000</span>
+      <span class="tag">东区 112.0000（权重 14）</span>
+      <span class="tag">西区 48.0000（权重 6）</span>
+      <span class="tag">甲/乙 是一间摊（斜杠属于名字）</span>
+      <span class="tag">丁 ＝ 一 32.0000 ＋ 二 16.0000</span>
+    </p>
+  </header>
+
+  <section class="card figure" aria-label="登记条牌子板布局矢量图">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780"
+  style="display:block;max-width:100%;height:auto" role="img"
+  aria-label="五张登记条对应的牌子板：全场宽160.0000，东区112.0000，西区48.0000，甲/乙40.0000，丙24.0000，丁48.0000（一32.0000加二16.0000），戊48.0000">
+  <rect width="1200" height="780" fill="#ffffff"/>
+  <g transform="translate(104 150) scale(6.4)" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif">
+  <defs>
+    <linearGradient id="grad-east" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#93c5fd"/>
+    </linearGradient>
+    <linearGradient id="grad-west" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <linearGradient id="grad-ab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="grad-c" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="grad-d" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="grad-e" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <!-- 牌子（按从外到里、从左到右的绘制顺序；子牌后画压在组牌之上） -->
+  <rect data-board="slip-sign" x="0" y="0" width="160" height="36" fill="#fcfdff"/>
+    <rect data-plate="all" x="0.0000" y="0.0000" width="160.0000" height="36.0000" fill="#f8fafc" stroke="#0f172a" stroke-width="0.34"><title>全场｜board｜权重 20｜x 0.0000 → 160.0000｜宽 160.0000</title></rect>
+  <rect data-plate="east" x="0.0000" y="2.4000" width="112.0000" height="31.2000" fill="url(#grad-east)" stroke="#1d4ed8" stroke-width="0.22"><title>东区｜zone｜权重 14｜x 0.0000 → 112.0000｜宽 112.0000</title></rect>
+  <rect data-plate="west" x="112.0000" y="2.4000" width="48.0000" height="31.2000" fill="url(#grad-west)" stroke="#0f766e" stroke-width="0.22"><title>西区｜zone｜权重 6｜x 112.0000 → 160.0000｜宽 48.0000</title></rect>
+  <rect data-plate="ab" x="0.0000" y="6.8000" width="40.0000" height="22.4000" fill="url(#grad-ab)" stroke="#1e40af" stroke-width="0.18"><title>甲/乙｜stall｜权重 5｜x 0.0000 → 40.0000｜宽 40.0000</title></rect>
+  <rect data-plate="c" x="40.0000" y="6.8000" width="24.0000" height="22.4000" fill="url(#grad-c)" stroke="#92400e" stroke-width="0.18"><title>丙｜stall｜权重 3｜x 40.0000 → 64.0000｜宽 24.0000</title></rect>
+  <rect data-plate="d" x="64.0000" y="6.8000" width="48.0000" height="22.4000" fill="url(#grad-d)" stroke="#5b21b6" stroke-width="0.18"><title>丁｜group｜权重 6｜x 64.0000 → 112.0000｜宽 48.0000</title></rect>
+  <rect data-plate="one" x="64.0000" y="12.6000" width="32.0000" height="13.6000" fill="#ede9fe" stroke="#7c3aed" stroke-width="0.16"><title>一｜stall｜权重 4｜x 64.0000 → 96.0000｜宽 32.0000</title></rect>
+  <rect data-plate="two" x="96.0000" y="12.6000" width="16.0000" height="13.6000" fill="#ddd6fe" stroke="#6d28d9" stroke-width="0.16"><title>二｜stall｜权重 2｜x 96.0000 → 112.0000｜宽 16.0000</title></rect>
+  <rect data-plate="e" x="112.0000" y="6.8000" width="48.0000" height="22.4000" fill="url(#grad-e)" stroke="#115e59" stroke-width="0.18"><title>戊｜stall｜权重 6｜x 112.0000 → 160.0000｜宽 48.0000</title></rect>
+  <rect data-frame="outer" x="0" y="0" width="160" height="36" fill="none" stroke="#111827" stroke-width="0.34"/>
+  
+  <!-- 全场外框顶条注记 -->
+  <text x="80" y="1.35" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.55" font-weight="800" fill="#0f172a" opacity="1">全场 · 权重 20 · 宽 160.0000（东区 112.0000 ＋ 西区 48.0000）</text>
+
+  <!-- 区牌顶条注记（区牌主体被下属牌子盖住，只露顶/底边） -->
+  <text x="56" y="4.55" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="2.15" font-weight="800" fill="#1e3a8a" opacity="1" stroke="#eff6ff" stroke-width="0.45" stroke-linejoin="round" paint-order="stroke">东区 · 权重 14 · 宽 112.0000</text>
+  <text x="136" y="4.55" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.95" font-weight="800" fill="#134e4a" opacity="1" stroke="#f0fdfa" stroke-width="0.45" stroke-linejoin="round" paint-order="stroke">西区 · 权重 6 · 宽 48.0000</text>
+
+  <!-- 甲/乙：登记条 1，摊名内含斜线 -->
+  <text x="20" y="15.2" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="3.5" font-weight="800" fill="#ffffff" opacity="1">甲/乙</text>
+  <text x="20" y="20.7" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.8" font-weight="600" fill="#dbeafe" opacity="1">登记条 1 · 权重 5</text>
+  <text x="20" y="25.1" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK SC','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1.5" font-weight="700" fill="#bfdbfe" opacity="1">宽 40.0000</text>
+
+  <!-- 丙：登记条 2 -->
+  <text x="52" y="15.2" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="3.3" font-weight="800" fill="#ffffff" opacity="1">丙</text>
+  <text x="52" y="20.7" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.7" font-weight="600" fill="#fef3c7" opacity="1">登记条 2 · 权重 3</text>
+  <text x="52" y="25.1" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK SC','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1.45" font-weight="700" fill="#fde68a" opacity="1">宽 24.0000</text>
+
+  <!-- 丁：无登记条的聚合组，顶条写组名，内部嵌一/二 -->
+  <text x="88" y="9.7" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="2.3" font-weight="800" fill="#ffffff" opacity="1" stroke="#4c1d95" stroke-width="0.4" stroke-linejoin="round" paint-order="stroke">丁 · 聚合（无登记条）· 权重 6</text>
+
+  <!-- 一：登记条 3 -->
+  <text x="80" y="17" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="3.2" font-weight="800" fill="#4c1d95" opacity="1">一</text>
+  <text x="80" y="21" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.55" font-weight="600" fill="#6d28d9" opacity="1">登记条 3 · 权重 4</text>
+  <text x="80" y="24.2" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK SC','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1.3" font-weight="700" fill="#5b21b6" opacity="1">宽 32.0000</text>
+
+  <!-- 二：登记条 4 -->
+  <text x="104" y="16.9" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="3" font-weight="800" fill="#4c1d95" opacity="1">二</text>
+  <text x="104" y="20.6" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.45" font-weight="600" fill="#6d28d9" opacity="1">登记条 4 · 权 2</text>
+  <text x="104" y="23.8" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK SC','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1.25" font-weight="700" fill="#5b21b6" opacity="1">16.0000</text>
+
+  <!-- 戊：登记条 5，与西区左右对齐、嵌在西区里面 -->
+  <text x="136" y="15.2" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="3.5" font-weight="800" fill="#ffffff" opacity="1">戊</text>
+  <text x="136" y="20.7" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.8" font-weight="600" fill="#ccfbf1" opacity="1">登记条 5 · 权重 6</text>
+  <text x="136" y="25.1" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK SC','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1.32" font-weight="700" fill="#99f6e4" opacity="1">宽 48.0000 · 与西区对齐</text>
+  
+  <!-- 板底到第一条尺寸链的延伸线 -->
+  <line x1="0" y1="36" x2="0" y2="40.6" stroke="#9aa3b2" stroke-width="0.12"/>
+  <line x1="40" y1="36" x2="40" y2="40.6" stroke="#9aa3b2" stroke-width="0.12"/>
+  <line x1="64" y1="36" x2="64" y2="40.6" stroke="#9aa3b2" stroke-width="0.12"/>
+  <line x1="96" y1="36" x2="96" y2="40.6" stroke="#9aa3b2" stroke-width="0.12"/>
+  <line x1="112" y1="36" x2="112" y2="40.6" stroke="#9aa3b2" stroke-width="0.12"/>
+  <line x1="160" y1="36" x2="160" y2="40.6" stroke="#9aa3b2" stroke-width="0.12"/>
+  <!-- 尺寸链一：五张登记条的五个摊段 -->
+  <line x1="0" y1="42.2" x2="40" y2="42.2" stroke="#1d4ed8" stroke-width="0.18"/>
+  <polygon points="0.0000,42.2000 0.9000,41.7800 0.9000,42.6200" fill="#1d4ed8"/>
+  <polygon points="40.0000,42.2000 39.1000,42.6200 39.1000,41.7800" fill="#1d4ed8"/>
+  <rect x="13.96" y="40.87" width="12.07" height="2.67" rx="0.35" fill="#ffffff" fill-opacity="0.97" stroke="#1d4ed8" stroke-opacity="0.25" stroke-width="0.1"/>
+  <text x="20" y="42.25" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.55" font-weight="700" fill="#1d4ed8" opacity="1">甲/乙 40.0000</text>
+  <line x1="40" y1="42.2" x2="64" y2="42.2" stroke="#b45309" stroke-width="0.18"/>
+  <polygon points="40.0000,42.2000 40.9000,41.7800 40.9000,42.6200" fill="#b45309"/>
+  <polygon points="64.0000,42.2000 63.1000,42.6200 63.1000,41.7800" fill="#b45309"/>
+  <rect x="46.93" y="40.87" width="10.15" height="2.67" rx="0.35" fill="#ffffff" fill-opacity="0.97" stroke="#b45309" stroke-opacity="0.25" stroke-width="0.1"/>
+  <text x="52" y="42.25" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.55" font-weight="700" fill="#b45309" opacity="1">丙 24.0000</text>
+  <line x1="64" y1="42.2" x2="96" y2="42.2" stroke="#6d28d9" stroke-width="0.18"/>
+  <polygon points="64.0000,42.2000 64.9000,41.7800 64.9000,42.6200" fill="#6d28d9"/>
+  <polygon points="96.0000,42.2000 95.1000,42.6200 95.1000,41.7800" fill="#6d28d9"/>
+  <rect x="74.93" y="40.87" width="10.15" height="2.67" rx="0.35" fill="#ffffff" fill-opacity="0.97" stroke="#6d28d9" stroke-opacity="0.25" stroke-width="0.1"/>
+  <text x="80" y="42.25" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.55" font-weight="700" fill="#6d28d9" opacity="1">一 32.0000</text>
+  <line x1="96" y1="42.2" x2="112" y2="42.2" stroke="#6d28d9" stroke-width="0.18"/>
+  <polygon points="96.0000,42.2000 96.9000,41.7800 96.9000,42.6200" fill="#6d28d9"/>
+  <polygon points="112.0000,42.2000 111.1000,42.6200 111.1000,41.7800" fill="#6d28d9"/>
+  <rect x="99.06" y="40.91" width="9.87" height="2.58" rx="0.35" fill="#ffffff" fill-opacity="0.97" stroke="#6d28d9" stroke-opacity="0.25" stroke-width="0.1"/>
+  <text x="104" y="42.25" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.5" font-weight="700" fill="#6d28d9" opacity="1">二 16.0000</text>
+  <line x1="112" y1="42.2" x2="160" y2="42.2" stroke="#0f766e" stroke-width="0.18"/>
+  <polygon points="112.0000,42.2000 112.9000,41.7800 112.9000,42.6200" fill="#0f766e"/>
+  <polygon points="160.0000,42.2000 159.1000,42.6200 159.1000,41.7800" fill="#0f766e"/>
+  <rect x="130.93" y="40.87" width="10.15" height="2.67" rx="0.35" fill="#ffffff" fill-opacity="0.97" stroke="#0f766e" stroke-opacity="0.25" stroke-width="0.1"/>
+  <text x="136" y="42.25" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.55" font-weight="700" fill="#0f766e" opacity="1">戊 48.0000</text>
+  <!-- 尺寸链二：丁 = 一 + 二 -->
+  <line x1="64" y1="48.6" x2="112" y2="48.6" stroke="#6d28d9" stroke-width="0.18"/>
+  <polygon points="64.0000,48.6000 64.9000,48.1800 64.9000,49.0200" fill="#6d28d9"/>
+  <polygon points="112.0000,48.6000 111.1000,49.0200 111.1000,48.1800" fill="#6d28d9"/>
+  <rect x="69.84" y="47.31" width="36.33" height="2.58" rx="0.35" fill="#ffffff" fill-opacity="0.97" stroke="#6d28d9" stroke-opacity="0.25" stroke-width="0.1"/>
+  <text x="88" y="48.65" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.5" font-weight="700" fill="#6d28d9" opacity="1">丁 48.0000 ＝ 32.0000 ＋ 16.0000（权重 6）</text>
+  <!-- 尺寸链三：东区 / 西区 -->
+  <line x1="0" y1="54.6" x2="112" y2="54.6" stroke="#1d4ed8" stroke-width="0.18"/>
+  <polygon points="0.0000,54.6000 0.9000,54.1800 0.9000,55.0200" fill="#1d4ed8"/>
+  <polygon points="112.0000,54.6000 111.1000,55.0200 111.1000,54.1800" fill="#1d4ed8"/>
+  <rect x="32.75" y="53.35" width="46.51" height="2.49" rx="0.35" fill="#ffffff" fill-opacity="0.97" stroke="#1d4ed8" stroke-opacity="0.25" stroke-width="0.1"/>
+  <text x="56" y="54.65" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.45" font-weight="700" fill="#1d4ed8" opacity="1">东区 112.0000（权重 14）＝ 40.0000 ＋ 24.0000 ＋ 48.0000</text>
+  <line x1="112" y1="54.6" x2="160" y2="54.6" stroke="#0f766e" stroke-width="0.18"/>
+  <polygon points="112.0000,54.6000 112.9000,54.1800 112.9000,55.0200" fill="#0f766e"/>
+  <polygon points="160.0000,54.6000 159.1000,55.0200 159.1000,54.1800" fill="#0f766e"/>
+  <rect x="125.88" y="53.35" width="20.23" height="2.49" rx="0.35" fill="#ffffff" fill-opacity="0.97" stroke="#0f766e" stroke-opacity="0.25" stroke-width="0.1"/>
+  <text x="136" y="54.65" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.45" font-weight="700" fill="#0f766e" opacity="1">西区 48.0000（权重 6）＝ 戊</text>
+  <!-- 尺寸链四：全场 -->
+  <line x1="0" y1="60.6" x2="160" y2="60.6" stroke="#0f172a" stroke-width="0.18"/>
+  <polygon points="0.0000,60.6000 0.9000,60.1800 0.9000,61.0200" fill="#0f172a"/>
+  <polygon points="160.0000,60.6000 159.1000,61.0200 159.1000,60.1800" fill="#0f172a"/>
+  <rect x="53.72" y="59.31" width="52.56" height="2.58" rx="0.35" fill="#ffffff" fill-opacity="0.97" stroke="#0f172a" stroke-opacity="0.25" stroke-width="0.1"/>
+  <text x="80" y="60.65" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.5" font-weight="700" fill="#0f172a" opacity="1">全场 160.0000（权重 20 ＝ 5 ＋ 3 ＋ 4 ＋ 2 ＋ 6；20 × 8.0000）</text>
+  <!-- 边界横坐标刻度 -->
+  <text x="0" y="66.2" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK SC','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1.35" font-weight="600" fill="#5b6472" opacity="1">0.0000</text>
+  <text x="40" y="66.2" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK SC','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1.35" font-weight="600" fill="#5b6472" opacity="1">40.0000</text>
+  <text x="64" y="66.2" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK SC','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1.35" font-weight="600" fill="#5b6472" opacity="1">64.0000</text>
+  <text x="96" y="66.2" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK SC','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1.35" font-weight="600" fill="#5b6472" opacity="1">96.0000</text>
+  <text x="112" y="66.2" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK SC','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1.35" font-weight="600" fill="#5b6472" opacity="1">112.0000</text>
+  <text x="160" y="66.2" text-anchor="middle" dominant-baseline="central" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK SC','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="1.35" font-weight="600" fill="#5b6472" opacity="1">160.0000</text>
+  <text x="80" y="70.4" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.45" font-weight="400" fill="#9aa3b2" opacity="1">横坐标 x（牌子宽度方向）：权重 1 ＝ 宽 8.0000，所有坐标单位一致</text>
+  <text x="80" y="75.6" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.32" font-weight="400" fill="#4b5563" opacity="1">宽度闭合：40.0000 ＋ 24.0000 ＋ 48.0000 ＝ 112.0000（东区）；32.0000 ＋ 16.0000 ＝ 48.0000（丁）；112.0000 ＋ 48.0000 ＝ 160.0000（全场）</text>
+  <text x="80" y="79.6" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.32" font-weight="400" fill="#6b7280" opacity="1">第一张登记条写作「东区/甲\/乙」：\/ 是转义斜线，摊名就是「甲/乙」这一间，不切成甲、乙两层；丁与西区、全场都没有自己的登记条。</text>
+  <!-- 标题 -->
+  <text x="80" y="-10.6" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="3.7" font-weight="800" fill="#111827" opacity="1">登记条与牌子板布局图</text>
+  <text x="80" y="-6.1" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Zen Hei',sans-serif" font-size="1.5" font-weight="500" fill="#4b5563" opacity="1">五张登记条（权重 5 · 3 · 4 · 2 · 6，合计 20）→ 九块可见牌子；权重 1 ＝ 宽 8.0000；东区在左、西区在右，一/二嵌在丁内，戊嵌在西区内</text>
+  </g>
+</svg>
+
+  </section>
+
+  <section class="card">
+    <h2>五张登记条（斜线路径与权重）</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>条号</th><th>登记条原文</th><th>正确切层</th><th>摊名</th><th class="num">权重</th><th class="num">牌子宽</th></tr></thead>
+      <tbody>
+
+      <tr>
+        <td class="num">1</td>
+        <td class="mono">东区/甲\/乙</td>
+        <td class="mono">东区 / 甲/乙</td>
+        <td>甲/乙</td>
+        <td class="num">5</td>
+        <td class="num">40.0000</td>
+      </tr>
+      <tr>
+        <td class="num">2</td>
+        <td class="mono">东区/丙</td>
+        <td class="mono">东区 / 丙</td>
+        <td>丙</td>
+        <td class="num">3</td>
+        <td class="num">24.0000</td>
+      </tr>
+      <tr>
+        <td class="num">3</td>
+        <td class="mono">东区/丁/一</td>
+        <td class="mono">东区 / 丁 / 一</td>
+        <td>一</td>
+        <td class="num">4</td>
+        <td class="num">32.0000</td>
+      </tr>
+      <tr>
+        <td class="num">4</td>
+        <td class="mono">东区/丁/二</td>
+        <td class="mono">东区 / 丁 / 二</td>
+        <td>二</td>
+        <td class="num">2</td>
+        <td class="num">16.0000</td>
+      </tr>
+      <tr>
+        <td class="num">5</td>
+        <td class="mono">西区/戊</td>
+        <td class="mono">西区 / 戊</td>
+        <td>戊</td>
+        <td class="num">6</td>
+        <td class="num">48.0000</td>
+      </tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note">第一条写作 <code>东区/甲/乙</code>：<code>/</code> 是转义斜线，解析为摊名「甲/乙」内部的一个 <code>/</code>，
+    所以它只占东区下的一层、宽 40.0000；若把每条斜线都当分隔符硬切，会凭空多出「甲→乙」一层，牌子板上没有这一层。</p>
+  </section>
+
+  <div class="grid">
+    <section class="card">
+      <h2>九块牌子几何明细（原点在全场左缘，x 沿宽度方向）</h2>
+      <div class="table-wrap">
+      <table>
+        <thead><tr><th>牌子</th><th>角色</th><th>挂在</th><th class="num">权重</th><th class="num">范围 (x,y) → (x₂,y₂)</th><th class="num">宽 × 高</th></tr></thead>
+        <tbody>
+
+      <tr>
+        <td><span class="dot" style="background:#f8fafc"></span>全场</td>
+        <td>board</td>
+        <td>—</td>
+        <td class="num">20</td>
+        <td class="num">(0.0000, 0.0000) → (160.0000, 36.0000)</td>
+        <td class="num">160.0000 × 36.0000</td>
+      </tr>
+      <tr>
+        <td><span class="dot" style="background:linear-gradient(#dbeafe,#93c5fd)"></span>东区</td>
+        <td>zone</td>
+        <td>全场</td>
+        <td class="num">14</td>
+        <td class="num">(0.0000, 2.4000) → (112.0000, 33.6000)</td>
+        <td class="num">112.0000 × 31.2000</td>
+      </tr>
+      <tr>
+        <td><span class="dot" style="background:linear-gradient(#ccfbf1,#5eead4)"></span>西区</td>
+        <td>zone</td>
+        <td>全场</td>
+        <td class="num">6</td>
+        <td class="num">(112.0000, 2.4000) → (160.0000, 33.6000)</td>
+        <td class="num">48.0000 × 31.2000</td>
+      </tr>
+      <tr>
+        <td><span class="dot" style="background:linear-gradient(#60a5fa,#1d4ed8)"></span>甲/乙</td>
+        <td>stall · 登记条 1</td>
+        <td>东区</td>
+        <td class="num">5</td>
+        <td class="num">(0.0000, 6.8000) → (40.0000, 29.2000)</td>
+        <td class="num">40.0000 × 22.4000</td>
+      </tr>
+      <tr>
+        <td><span class="dot" style="background:linear-gradient(#fbbf24,#d97706)"></span>丙</td>
+        <td>stall · 登记条 2</td>
+        <td>东区</td>
+        <td class="num">3</td>
+        <td class="num">(40.0000, 6.8000) → (64.0000, 29.2000)</td>
+        <td class="num">24.0000 × 22.4000</td>
+      </tr>
+      <tr>
+        <td><span class="dot" style="background:linear-gradient(#8b5cf6,#6d28d9)"></span>丁</td>
+        <td>group</td>
+        <td>东区</td>
+        <td class="num">6</td>
+        <td class="num">(64.0000, 6.8000) → (112.0000, 29.2000)</td>
+        <td class="num">48.0000 × 22.4000</td>
+      </tr>
+      <tr>
+        <td><span class="dot" style="background:#ede9fe"></span>一</td>
+        <td>stall · 登记条 3</td>
+        <td>丁</td>
+        <td class="num">4</td>
+        <td class="num">(64.0000, 12.6000) → (96.0000, 26.2000)</td>
+        <td class="num">32.0000 × 13.6000</td>
+      </tr>
+      <tr>
+        <td><span class="dot" style="background:#ddd6fe"></span>二</td>
+        <td>stall · 登记条 4</td>
+        <td>丁</td>
+        <td class="num">2</td>
+        <td class="num">(96.0000, 12.6000) → (112.0000, 26.2000)</td>
+        <td class="num">16.0000 × 13.6000</td>
+      </tr>
+      <tr>
+        <td><span class="dot" style="background:linear-gradient(#2dd4bf,#0d9488)"></span>戊</td>
+        <td>stall · 登记条 5</td>
+        <td>西区</td>
+        <td class="num">6</td>
+        <td class="num">(112.0000, 6.8000) → (160.0000, 29.2000)</td>
+        <td class="num">48.0000 × 22.4000</td>
+      </tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="note">任务书只规定宽度与左右缘对齐；表中 y/height 是图面表现嵌套层级的竖直槽位。
+      恒等式：40.0000＋24.0000＋48.0000＝112.0000；32.0000＋16.0000＝48.0000；112.0000＋48.0000＝160.0000。</p>
+    </section>
+
+    <section class="card">
+      <h2>任务书恒等式复核（29/29 通过）</h2>
+      <ul class="checks">
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>第一张登记条原文为 东区/甲\/乙（含反斜杠转义） <code>= 东区/甲\/乙</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>转义解析后第一条路径是两段 [东区, 甲/乙]，不是三层 <code>= ["东区","甲/乙"]</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>摊名「甲/乙」内部确实夹着一条斜线 <code>= 甲/乙</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>错误硬切对照：去掉转义再按每条斜线切会得到 东区/甲/乙 三层（牌子上无此层） <code>= ["东区","甲","乙"]</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>parseSlipPath → formatSlipPath 对五张条全部可逆 <code>= 5/5 可逆</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>五张登记条的摊名依次为 甲/乙、丙、一、二、戊 <code>= 甲/乙、丙、一、二、戊</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>比例尺 UNIT_WIDTH = 8（写作 8.0000） <code>= 8.0000</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>登记摊「甲/乙」：权重 5 × 8.0000 = 40.0000 <code>= 40</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>登记摊「丙」：权重 3 × 8.0000 = 24.0000 <code>= 24</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>登记摊「一」：权重 4 × 8.0000 = 32.0000 <code>= 32</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>登记摊「二」：权重 2 × 8.0000 = 16.0000 <code>= 16</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>登记摊「戊」：权重 6 × 8.0000 = 48.0000 <code>= 48</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>五张登记条权重合计 5 + 3 + 4 + 2 + 6 = 20 <code>= 20</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>全场宽度 = 权重合计 20 × 8.0000 = 160.0000 <code>= 160.0000</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>丁没有登记条：丁权重 = 一 4 + 二 2 = 6 <code>= 6</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>丁牌子宽 = 一 32.0000 + 二 16.0000 = 48.0000 <code>= 48.0000</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>东区权重 = 甲/乙 5 + 丙 3 + 丁 6 = 14 <code>= 14</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>东区宽度闭合：40.0000 + 24.0000 + 48.0000 = 112.0000 <code>= 112.0000</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>西区没有登记条：西区权重 = 戊权重 = 6 <code>= 6/6</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>西区与戊两块牌子同宽且左右对齐：均为 [112.0000, 160.0000] <code>= 112.0000..160.0000 / 112.0000..160.0000</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>全场宽度闭合：东区 112.0000 + 西区 48.0000 = 160.0000 <code>= 160.0000</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>甲/乙左缘与东区、全场左缘对齐：x = 0.0000 <code>= 0.0000/0.0000/0.0000</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>丙紧挨甲/乙右侧：丙 x = 40.0000，左缘接甲/乙右缘 40.0000 <code>= 40.0000（甲/乙右缘 40.0000）</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>丁在丙右侧：丁 x = 64.0000，丁右缘 112.0000 与东区右缘对齐 <code>= 64.0000..112.0000（东区右缘 112.0000）</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>一在丁内左侧 [64.0000,96.0000]，二在右侧 [96.0000,112.0000]，首尾相接 <code>= 64.0000..96.0000 / 96.0000..112.0000</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>西区在东区右边：东区右缘 112.0000 ＝ 西区左缘 112.0000；西区右缘＝全场右缘 160.0000 <code>= 112.0000 = 112.0000；160.0000 = 160.0000</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>丁牌宽 48.0000 与西区牌宽 48.0000 相等（一个在东区里面，一个在东区旁边） <code>= 48.0000 / 48.0000</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>SPEC 九块牌子的 x/width/right 与解析布局逐字一致 <code>= 9/9 一致</code></span></li>
+
+        <li class="ok"><span class="mark">✓</span>
+          <span>d3-hierarchy hierarchy.sum + partition(size=[160,40]) 复算九块牌子坐标全部相同 <code>= 9/9 一致</code></span></li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>
+    由 <code>node scripts/slip-sign.mjs</code> 依据五张登记条与任务书坐标生成；
+    <code>node scripts/verify-slip-sign.mjs</code> 可独立校验 SVG 坐标、标注与全部恒等式；
+    布局同时用仓库内 <code>d3-hierarchy</code> 的 hierarchy.sum / partition 复算。
+  </footer>
+</main>
+</body>
+</html>

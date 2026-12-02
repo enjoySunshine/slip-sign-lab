@@ -13,3 +13,16 @@ export {default as treemapSlice} from "./treemap/slice.js";
 export {default as treemapSliceDice} from "./treemap/sliceDice.js";
 export {default as treemapSquarify} from "./treemap/squarify.js";
 export {default as treemapResquarify} from "./treemap/resquarify.js";
+export {
+  UNIT_WIDTH,
+  ROOT_NAME,
+  SLIP_RECORDS,
+  format4,
+  parseSlipPath,
+  formatSlipPath,
+  parseSlips,
+  buildSignTree,
+  layoutSignTree,
+  flattenPlates,
+  buildSignBoard
+} from "./slipSign.js";
